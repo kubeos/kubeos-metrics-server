@@ -1,6 +1,8 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: metrics-server
 Source: https://github.com/kubeos/KubeOS-Linux
+Comment: The metrics-server binary is the upstream Apache-2.0 package; it is
+ not part of this source package.
 
 Files: *
 Copyright: The Kubernetes Authors

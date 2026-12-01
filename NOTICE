@@ -1,0 +1,12 @@
+KubeOS: kubeos-metrics-server
+Copyright 2026 KubeOS contributors
+
+This repository's own work - the packaging in debian/ and the systemd unit -
+is licensed AGPL-3.0 (see LICENSE).
+
+The metrics-server binary is the upstream metrics-server package, licensed
+Apache-2.0. It is not part of this repository's source; its copyright is with
+the metrics-server project.
+
+KubeOS is not affiliated with, endorsed by, or sponsored by the Kubernetes
+project or the Cloud Native Computing Foundation.
